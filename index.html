@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h2>Student Information Form</h2>
+
+    <form>
+
+        <label>Full Name:</label><br>
+        <input type="text" name="fullname" placeholder="Enter your full name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" min="10" max="30" required><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob" required><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+
+        <label>Subjects Interested In:</label><br>
+        <input type="checkbox" name="subject" value="HTML"> HTML
+        <input type="checkbox" name="subject" value="CSS"> CSS
+        <input type="checkbox" name="subject" value="JavaScript"> JavaScript
+        <input type="checkbox" name="subject" value="Python"> Python
+        <br><br>
+
+        <label>Class:</label><br>
+        <select name="class" required>
+            <option value="">--Select Class--</option>
+            <option value="9th">9th</option>
+            <option value="10th">10th</option>
+            <option value="11th">11th</option>
+            <option value="12th">12th</option>
+        </select>
+        <br><br>
+
+        <label>Upload Your Picture:</label><br>
+        <input type="file" name="user image">
+        <input type="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe3ABLvOnEEVmfgX4CMlyCkbYaBY7tg9Tuzw&s">
+        <br><br>
+
+        <label>Favorite Color:</label><br>
+        <input type="color" name="color"><br><br>
+<button>submit</button>
+
+</body>
+</html>
